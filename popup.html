@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Agente Whatsapp</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+
+<div class="header">
+  <div class="header-top">
+    <div class="logo">💬</div>
+    <span class="title">Agente Whatsapp</span>
+  </div>
+  <div class="subtitle">Assinatura automática no WhatsApp Web</div>
+</div>
+
+<div class="status-bar">
+  <label class="toggle">
+    <input type="checkbox" id="toggle-enabled" checked />
+    <div class="toggle-track"><div class="toggle-thumb"></div></div>
+  </label>
+  <span class="toggle-label toggle-wrap">Ativo</span>
+  <div id="active-name-display">—</div>
+</div>
+
+<div class="body">
+  <div class="add-form">
+    <div class="input-wrap">
+      <input type="text" id="name-input" placeholder="Adicionar nome..." maxlength="40" />
+    </div>
+    <button class="btn-add" id="btn-add" title="Adicionar">+</button>
+  </div>
+
+  <div class="section-label">Nomes salvos</div>
+  <div class="names-list" id="names-list"></div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="popup.js"></script>
+</body>
+</html>
